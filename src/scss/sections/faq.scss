@@ -1,0 +1,83 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.faq {
+  padding-bottom: 50px;
+
+  &__content {
+    margin-top: 50px;
+    flex-direction: column;
+    @include flex(flex-start, stretch);
+
+    @media (min-width: $laptop) {
+      flex-direction: row;
+      gap: 30px;
+    }
+  }
+
+  &__left {
+    overflow-x: hidden;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid $green-85;
+    background: $green-95;
+
+    @media (min-width: $laptop) {
+      padding: 50px;
+      max-width: 837px;
+    }
+  }
+
+  &__item {
+    padding: 22px 0;
+    border-bottom: 1px solid $green-85;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &__question {
+    color: $grey-15;
+    font-family: $font-urbanist;
+    font-size: 16px;
+    font-weight: 600;
+
+    @media (min-width: $laptop) {
+      font-size: 18px;
+    }
+  }
+
+  &__answer {
+    margin-top: 24px;
+    color: $grey-20;
+    font-family: $font-urbanist;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+
+    @media (min-width: $laptop) {
+      font-size: 16px;
+      max-width: 656px;
+    }
+  }
+
+  &__button {
+    flex-shrink: 0;
+  }
+
+  &__rigth {
+    margin-top: 20px;
+    padding: 50px 24px;
+    border-radius: 12px;
+    border: 1px solid $green-85;
+    background: $green-95;
+    @include flex(center, flex-start);
+  }
+}
