@@ -135,6 +135,20 @@
     }
   }
 
+  &__period {
+    color: $grey-20;
+    font-family: $font-urbanist;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    margin-left: -9px;
+    vertical-align: 5px;
+
+    @media (min-width: $desktop) {
+      font-size: 18px;
+    }
+  }
+
   &__btn {
     width: 298px;
     margin-top: 24px;

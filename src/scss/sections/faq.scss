@@ -4,14 +4,29 @@
 .faq {
   padding-bottom: 50px;
 
+  @media (min-width: $laptop) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  @media (min-width: $desktop) {
+    padding-top: 150px;
+    padding-bottom: 150px;
+  }
+
   &__content {
     margin-top: 50px;
     flex-direction: column;
     @include flex(flex-start, stretch);
 
     @media (min-width: $laptop) {
+      margin-top: 60px;
       flex-direction: row;
-      gap: 30px;
+      @include flex(flex-start, flex-start, 30px);
+    }
+
+    @media (min-width: $desktop) {
+      margin-top: 80px;
     }
   }
 
@@ -25,6 +40,11 @@
     @media (min-width: $laptop) {
       padding: 50px;
       max-width: 837px;
+    }
+
+    @media (min-width: $desktop) {
+      padding: 60px;
+      max-width: 1058px;
     }
   }
 
@@ -41,6 +61,10 @@
     display: flex;
     justify-content: space-between;
     gap: 20px;
+
+    @media (min-width: $desktop) {
+      gap: 50px;
+    }
   }
 
   &__question {
@@ -51,6 +75,17 @@
 
     @media (min-width: $laptop) {
       font-size: 18px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 20px;
+    }
+  }
+
+  &__icon {
+    @media (min-width: $desktop) {
+      width: 48px;
+      height: 48px;
     }
   }
 
@@ -66,6 +101,11 @@
       font-size: 16px;
       max-width: 656px;
     }
+
+    @media (min-width: $desktop) {
+      font-size: 20px;
+      max-width: 900px;
+    }
   }
 
   &__button {
@@ -78,6 +118,81 @@
     border-radius: 12px;
     border: 1px solid $green-85;
     background: $green-95;
-    @include flex(center, flex-start);
+    @include flex(center, center);
+
+    @media (min-width: $laptop) {
+      margin-top: 0;
+      padding: 60px 24px;
+      flex: 1;
+    }
+
+    @media (min-width: $desktop) {
+      padding: 80px 30px;
+    }
+  }
+
+  &__image {
+    @media (min-width: $laptop) {
+      width: 100px;
+      height: 100px;
+    }
+
+    @media (min-width: $desktop) {
+      width: 120px;
+      height: 120px;
+    }
+  }
+
+  &__wrapper {
+    flex-direction: column;
+    @include flex(center);
+  }
+
+  &__caption {
+    margin-top: 30px;
+    color: $dark-green-20;
+    font-family: $font-urbanist;
+    font-size: 22px;
+    font-weight: 600;
+
+    @media (min-width: $laptop) {
+      font-size: 26px;
+      margin-top: 50px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 34px;
+    }
+  }
+
+  &__desc {
+    color: $grey-20;
+    margin-top: 6px;
+    font-family: $font-urbanist;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+
+    @media (min-width: $laptop) {
+      font-size: 16px;
+      margin-top: 12px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 18px;
+      margin-top: 16px;
+    }
+  }
+
+  &__btn {
+    width: 135px;
+    height: 49px;
+    margin-top: 30px;
+
+    @media (min-width: $desktop) {
+      width: 178px;
+      height: 63px;
+      margin-top: 50px;
+    }
   }
 }
