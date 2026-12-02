@@ -96,12 +96,10 @@
   &__img {
     @media (min-width: $laptop) {
       width: 305px;
-      height: 384px;
     }
 
     @media (min-width: $desktop) {
       width: 376px;
-      height: 470px;
     }
   }
 
