@@ -1,0 +1,146 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.table {
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  @media (min-width: $laptop) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  @media (min-width: $desktop) {
+    padding-top: 150px;
+    padding-bottom: 150px;
+  }
+
+  &__content {
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid $green-85;
+    scrollbar-width: none;
+    // prettier-ignore
+    background: linear-gradient($green-70, $green-70) no-repeat left 30px bottom 14px / 140px 4px, $green-95;
+    @include flex(flex-start, flex-start, 40px);
+
+    @media (min-width: $laptop) {
+      padding: 50px;
+      gap: 0;
+      background: $green-95;
+    }
+  }
+
+  &__column {
+    @include flex(flex-start, stretch, 0);
+    flex-direction: column;
+
+    &:first-child {
+      width: 100%;
+    }
+
+    @media (min-width: $laptop) {
+      &:not(:first-child) {
+        border-left: 1px solid $green-70;
+        width: 236px;
+        flex-shrink: 0;
+        align-items: center;
+      }
+    }
+    @media (min-width: $desktop) {
+      &:first-child {
+        padding-right: 30px;
+      }
+
+      &:not(:first-child) {
+        width: 291px;
+      }
+    }
+  }
+
+  &__btn {
+    width: 100%;
+    height: 55px;
+    background: $dark-green-20;
+    color: $white;
+
+    &--wide {
+      padding: 14px 20px;
+      @include flex(flex-start, center);
+    }
+
+    @media (min-width: $laptop) {
+      width: 177px;
+      height: 62px;
+      padding: 16px 24px;
+
+      &--wide {
+        width: 440px;
+      }
+    }
+
+    @media (min-width: $desktop) {
+      width: 231px;
+      padding: 30px;
+
+      &--wide {
+        width: 622px;
+      }
+    }
+  }
+
+  &__items {
+    @include flex(flex-start, stretch, 30px);
+    flex-direction: column;
+  }
+
+  &__title {
+    color: $grey-15;
+    position: relative;
+    padding: 30px 0;
+    font-family: $font-urbanist;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 160%;
+    white-space: nowrap;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: calc(100% + 711px);
+      height: 1px;
+      border-bottom: 1px solid $green-70;
+
+      @media (min-width: $desktop) {
+        width: calc(100% + 873px);
+      }
+    }
+
+    @media (min-width: $laptop) {
+      font-size: 18px;
+      padding: 40px 0;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 20px;
+      padding: 50px 0;
+    }
+  }
+  svg {
+    display: none;
+
+    @media (min-width: $laptop) {
+      display: flex;
+      align-self: center;
+      width: 32px;
+      height: 32px;
+      margin: 38.4px 0;
+    }
+
+    @media (min-width: $desktop) {
+      margin: 50px 0;
+    }
+  }
+}

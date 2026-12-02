@@ -32,19 +32,19 @@
 
   &__left {
     overflow-x: hidden;
-    padding: 30px;
+    padding: 29px;
     border-radius: 12px;
     border: 1px solid $green-85;
     background: $green-95;
 
     @media (min-width: $laptop) {
-      padding: 50px;
-      max-width: 837px;
+      padding: 49px;
+      width: 837px;
     }
 
     @media (min-width: $desktop) {
-      padding: 60px;
-      max-width: 1058px;
+      padding: 49px;
+      width: 1028px;
     }
   }
 
@@ -103,7 +103,7 @@
     }
 
     @media (min-width: $desktop) {
-      font-size: 20px;
+      font-size: 18px;
       max-width: 900px;
     }
   }

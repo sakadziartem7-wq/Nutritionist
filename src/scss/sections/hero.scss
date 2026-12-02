@@ -18,16 +18,22 @@
 
   &__img {
     width: 390px;
-    height: 373px;
 
     @media (min-width: $laptop) {
-      width: 710px;
-      height: 712px;
+      display: none;
     }
 
-    @media (min-width: $desktop) {
-      width: 949px;
-      height: 832px;
+    &--border-radius {
+      display: none;
+
+      @media (min-width: $laptop) {
+        display: block;
+        width: 710px;
+      }
+
+      @media (min-width: $desktop) {
+        width: 949px;
+      }
     }
   }
 

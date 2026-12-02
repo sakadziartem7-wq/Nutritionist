@@ -21,12 +21,10 @@
     @include flex(flex-start, center, 20px);
 
     @media (min-width: $laptop) {
-      gap: 45px;
       padding: 24px 80px;
     }
 
     @media (min-width: $desktop) {
-      gap: 60px;
       padding: 30px 150px;
     }
   }
